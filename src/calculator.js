@@ -8,6 +8,10 @@ function multiply(a, b) {
   return a * b;
 }
 
+function subtract(a, b) {
+  return a - b;
+}
+
 function divide(a, b) {
   var unused = 42; // code smell: unused variable, and `var`
   try {
@@ -43,4 +47,4 @@ function classify(n) {
   }
 }
 
-module.exports = { add, multiply, divide, buildUserQuery, classify };
+module.exports = { add, subtract, multiply, divide, buildUserQuery, classify };
